@@ -21,6 +21,10 @@
     <img src="https://raw.githubusercontent.com/JoaoIto/JoaoIto/refs/heads/main/assets/images/aws-certified-ai-practitioner.png" width="120" alt="AWS Certified AI Practitioner">
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
+    <a href="https://www.credly.com/badges/68f52856-8607-49d9-8997-3ade8bdbf9d2/public_url" target="_blank">
+    <img src="https://github.com/JoaoIto/JoaoIto/blob/main/assets/images/google-cloud-computing-foundations-certificate.png?raw=true" width="120" alt="AWS Certified AI Practitioner">
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.credly.com/badges/71009d90-d6a4-48b8-83fc-44f5cfa402ea/public_url" target="_blank">
     <img src="https://github.com/JoaoIto/JoaoIto/blob/main/assets/images/google-ai-professional-certificate.png" width="120" alt="Google AI Professional">
   </a>
